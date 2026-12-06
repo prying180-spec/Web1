@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payments — King's Restaurant</title>
+  <style>
+    :root{--blue:#174ea6;--blue2:#2563eb;--pale:#eef5ff;--ink:#172033;--muted:#718096;--line:#e7edf5;--white:#fff;--green:#18a058;--red:#dc3545}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:#f5f8fc;color:var(--ink)}
+    .app{display:grid;grid-template-columns:238px 1fr;min-height:100vh}.sidebar{background:var(--blue);color:white;padding:26px 18px}.brand{display:flex;gap:12px;align-items:center;padding:0 10px 28px}.brand-mark{width:42px;height:42px;border:2px solid white;border-radius:12px;display:grid;place-items:center;font-size:22px;font-weight:800}.brand span{display:block;font-size:11px;opacity:.75;margin-top:2px}.nav{display:grid;gap:7px}.nav a{color:#dbe8ff;text-decoration:none;padding:12px 13px;border-radius:9px;font-size:14px}.nav a.active,.nav a:hover{background:white;color:var(--blue);font-weight:700}.nav a span{display:inline-block;width:25px}
+    main{padding:28px 32px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.topbar h1{margin:0;font-size:26px}.topbar p{margin:6px 0 0;color:var(--muted);font-size:14px}.actions{display:flex;gap:10px}.btn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px;height:42px;padding:0 15px;font-weight:700}.btn.primary{border-color:var(--blue);background:var(--blue);color:white}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}.card{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 12px rgba(25,73,130,.03)}.stat{padding:18px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.icon{width:34px;height:34px;border-radius:8px;background:var(--pale);color:var(--blue);display:grid;place-items:center}.value{font-size:26px;font-weight:800;margin:12px 0 5px}.meta{font-size:12px;color:var(--green)}
+    .panel{padding:20px;margin-bottom:18px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.panel h2{font-size:16px;margin:0}.filters{display:flex;gap:8px}.search{height:38px;width:210px;border:1px solid var(--line);border-radius:8px;padding:0 12px}.filter{height:38px;border:1px solid var(--line);border-radius:8px;background:white;padding:0 12px;color:var(--muted)}
+    table{width:100%;border-collapse:collapse}th{text-align:left;color:var(--muted);font-size:12px;padding:11px;border-bottom:1px solid var(--line)}td{font-size:13px;padding:14px 11px;border-bottom:1px solid var(--line)}tr:last-child td{border:0}.customer{display:flex;align-items:center;gap:9px}.avatar{width:32px;height:32px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:11px}.badge{font-size:11px;padding:5px 8px;border-radius:20px;font-weight:700}.paid{background:#e8f7ef;color:var(--green)}.pending{background:#fff5de;color:#b67800}.refunded{background:#fdecec;color:var(--red)}.method{color:var(--muted)}
+    .bottom{display:grid;grid-template-columns:1fr 1fr;gap:18px}.method-row,.settlement-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.method-row:last-child,.settlement-row:last-child{border:0}.method-row strong,.settlement-row strong{font-size:14px}.amount{color:var(--green)}
+    @media(max-width:1050px){.stats{grid-template-columns:repeat(2,1fr)}.bottom{grid-template-columns:1fr}}@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{display:none}main{padding:20px 16px}.stats{grid-template-columns:1fr 1fr}.topbar{align-items:flex-start}.topbar p{max-width:220px}.actions .btn:first-child{display:none}.panel{overflow-x:auto}.table-wrap{min-width:680px}.filters{display:none}}
+  </style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">K</div><div><strong>King's</strong><span>RESTAURANT</span></div></div>
+    <nav class="nav"><a href="index.html"><span>▦</span>Dashboard</a><a href="#"><span>⌑</span>Reservations</a><a href="#"><span>◫</span>Orders</a><a href="#"><span>♧</span>Menu</a><a href="#"><span>♙</span>Customers</a><a href="#"><span>◎</span>Tables</a><a href="#"><span>▤</span>Inventory</a><a class="active" href="payments.html"><span>$</span>Payments</a><a href="#"><span>▥</span>Reports</a></nav>
+  </aside>
+  <main>
+    <header class="topbar"><div><h1>Payments</h1><p>Track transactions, settlements, and refunds</p></div><div class="actions"><button class="btn">Export</button><button class="btn primary">+ Collect Payment</button></div></header>
+    <section class="stats">
+      <div class="card stat"><div class="stat-top"><span>Total Revenue</span><div class="icon">$</div></div><div class="value">$24,680</div><div class="meta">↑ 8.4% this week</div></div>
+      <div class="card stat"><div class="stat-top"><span>Payments Today</span><div class="icon">✓</div></div><div class="value">126</div><div class="meta">$8,420 collected</div></div>
+      <div class="card stat"><div class="stat-top"><span>Pending</span><div class="icon">◷</div></div><div class="value">$1,240</div><div class="meta">14 invoices</div></div>
+      <div class="card stat"><div class="stat-top"><span>Refunded</span><div class="icon">↩</div></div><div class="value">$386</div><div class="meta">5 transactions</div></div>
+    </section>
+    <section class="card panel"><div class="panel-head"><h2>Recent Transactions</h2><div class="filters"><input class="search" placeholder="Search customer or receipt" /><select class="filter"><option>All status</option><option>Paid</option><option>Pending</option><option>Refunded</option></select></div></div><div class="table-wrap"><table><thead><tr><th>Customer</th><th>Receipt</th><th>Date</th><th>Method</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead><tbody>
+      <tr><td><div class="customer"><div class="avatar">JW</div><strong>James Wilson</strong></div></td><td>#KR-1048</td><td>Dec 6, 7:42 PM</td><td class="method">Visa •••• 4242</td><td><strong>$284.50</strong></td><td><span class="badge paid">Paid</span></td><td>•••</td></tr>
+      <tr><td><div class="customer"><div class="avatar">ED</div><strong>Emma Davis</strong></div></td><td>#KR-1047</td><td>Dec 6, 7:18 PM</td><td class="method">Mastercard •••• 1884</td><td><strong>$126.00</strong></td><td><span class="badge paid">Paid</span></td><td>•••</td></tr>
+      <tr><td><div class="customer"><div class="avatar">RC</div><strong>Robert Chen</strong></div></td><td>#KR-1046</td><td>Dec 6, 6:55 PM</td><td class="method">Cash</td><td><strong>$412.75</strong></td><td><span class="badge pending">Pending</span></td><td>•••</td></tr>
+      <tr><td><div class="customer"><div class="avatar">SM</div><strong>Sophia Martin</strong></div></td><td>#KR-1045</td><td>Dec 6, 6:32 PM</td><td class="method">Visa •••• 9901</td><td><strong>$96.25</strong></td><td><span class="badge refunded">Refunded</span></td><td>•••</td></tr>
+      <tr><td><div class="customer"><div class="avatar">DL</div><strong>Daniel Lewis</strong></div></td><td>#KR-1044</td><td>Dec 6, 6:10 PM</td><td class="method">Apple Pay</td><td><strong>$178.40</strong></td><td><span class="badge paid">Paid</span></td><td>•••</td></tr>
+    </tbody></table></div></section>
+    <section class="bottom">
+      <div class="card panel"><div class="panel-head"><h2>Payment Methods</h2></div><div class="method-row"><span>💳 Card payments</span><strong>68%</strong></div><div class="method-row"><span>📱 Digital wallets</span><strong>21%</strong></div><div class="method-row"><span>💵 Cash</span><strong>11%</strong></div></div>
+      <div class="card panel"><div class="panel-head"><h2>Latest Settlement</h2><span class="badge paid">Completed</span></div><div class="settlement-row"><span>Gross volume</span><strong>$8,420.00</strong></div><div class="settlement-row"><span>Processing fees</span><strong>-$164.18</strong></div><div class="settlement-row"><span>Net deposit</span><strong class="amount">$8,255.82</strong></div></div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
